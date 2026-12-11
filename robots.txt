@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freud-psicanalise.vercel.app/sitemap.xml
